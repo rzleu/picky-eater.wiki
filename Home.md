@@ -1,4 +1,4 @@
-Welcome to the picky-eater wiki!
+Welcome to the Picky Eater wiki!
 
 * [Background and Overview](https://github.com/rzleu/picky-eater/wiki/Background-and-Overview)
 * [Functionality and MVP](https://github.com/rzleu/picky-eater/wiki/Functionality-and-MVP)
