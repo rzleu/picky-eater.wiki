@@ -1,4 +1,4 @@
-# Core Functionality and MVP
+# Functionality and MVP
 
 * [ ] A user should be able to log in to an existing account
 * [ ] A non-existing user should be able to sign up/create an account
