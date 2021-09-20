@@ -10,6 +10,6 @@
 * [ ] Users can send invite links to other users to start swiping
 
 ### Bonus Features
-* Favorites
-* Recommended favorites based off previous matches and stored favorites
-* Live Chat
+* [ ] Favorites
+* [ ] Recommended favorites based off previous matches and stored favorites
+* [ ] Live Chat
