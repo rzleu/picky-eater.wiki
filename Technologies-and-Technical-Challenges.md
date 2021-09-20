@@ -4,4 +4,8 @@
 ### Other Technologies
 - Websockets
 - Axios
+- placeholder Restaurant API
 ## Technical Challenges
+- Embedding vs. Referencing
+- Matching on single session
+- Git Workflow
