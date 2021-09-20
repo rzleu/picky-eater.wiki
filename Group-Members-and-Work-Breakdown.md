@@ -8,13 +8,22 @@
 ### September 18 - 19
 - MERN curriculum
 - Project proposal 
-- Frontend and backend user authorization
 ### September 20
-- 
+- Frontend and backend user authorization
+- Schemas for dishes
+- Restaurant API
+- Logo Design
 ### September 21
--
+- WebSockets
+- CRUD implementation
+  - Favorites
+  - Events
 ### September 22
--
+- Swipe feature
+- Match feature
 ### September 23
--
+- Production README
+- Final CSS 
+- Push to Heroku
+- Final Bug fixes
 
