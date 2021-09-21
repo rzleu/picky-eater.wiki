@@ -15,9 +15,6 @@
 - Logo Design
 ### September 21
 - WebSockets
-- CRUD implementation
-  - Favorites
-  - Events
 ### September 22
 - Swipe feature
 - Match feature
