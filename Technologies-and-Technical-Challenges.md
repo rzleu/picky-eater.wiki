@@ -4,7 +4,7 @@
 ### Other Technologies
 - Websockets
 - Axios
-- placeholder Restaurant API
+- Travel Advisor API
 ## Technical Challenges
 - Embedding vs. Referencing
 - Matching on single session
