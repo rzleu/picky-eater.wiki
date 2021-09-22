@@ -1,6 +1,6 @@
-Welcome to the Picky Eater wiki!
+Welcome to the pickyEatr wiki!
 
-# Picky Eater Design Documents
+# pickyEatr Design Documents
 - [Background and Overview](https://github.com/rzleu/picky-eater/wiki/Background-and-Overview)
 - [Functionality and MVP](https://github.com/rzleu/picky-eater/wiki/Functionality-and-MVP)
 - [Technologies and Technical Challenges](https://github.com/rzleu/picky-eater/wiki/Group-Members-and-Work-Breakdown)
